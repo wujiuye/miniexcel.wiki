@@ -1,6 +1,6 @@
 # miniexcel
 
-## 支持的文件格式：(见：`com.wujiuye.miniexcel.excel.ExcelFileType`)
+## 支持的文件格式：(见：`ExcelFileType`)
 * csv
 * xls
 * xlsx
